@@ -1,4 +1,4 @@
-﻿//#define TASK04
+﻿#define TASK04
 using FluentAssertions;
 using tasks;
 
@@ -644,4 +644,4 @@ public class EnumerableExtensionsTests
         result.standardDeviation.Should().BeApproximately(0.81649, 0.0001);
     }
 }
-#endif // TASK04
+#endif //TASK04
